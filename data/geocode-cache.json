@@ -1137,5 +1137,36 @@
     "lat": 40.7594223,
     "lon": -73.9761615,
     "borough": "manhattan"
+  },
+  "1443 York Ave (Zuri Coffee), New York, NY": {
+    "lat": 40.7699901,
+    "lon": -73.9517173,
+    "borough": "manhattan"
+  },
+  "172 West 4th Street, New York, NY": {
+    "lat": 40.7321451,
+    "lon": -74.0017362,
+    "borough": "manhattan"
+  },
+  "200 1st Ave (Brodo's East Village), New York, NY": {
+    "lat": 40.7300932,
+    "lon": -73.983263,
+    "borough": "manhattan"
+  },
+  "128 Bedford Ave Ste B (Brooklyn), New York, NY": null,
+  "89 5th Ave, New York, NY": {
+    "lat": 40.7374263,
+    "lon": -73.9921437,
+    "borough": "manhattan"
+  },
+  "169 West 10th St, New York, NY": {
+    "lat": 40.7344593,
+    "lon": -74.0020971,
+    "borough": "manhattan"
+  },
+  "525 West 24th Street, New York, NY": {
+    "lat": 40.7491286,
+    "lon": -74.0049767,
+    "borough": "manhattan"
   }
 }
