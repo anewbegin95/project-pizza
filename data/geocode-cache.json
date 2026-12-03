@@ -1168,5 +1168,10 @@
     "lat": 40.7491286,
     "lon": -74.0049767,
     "borough": "manhattan"
+  },
+  "289 Bleecker Street, New York, NY": {
+    "lat": 40.7321528,
+    "lon": -74.0033037,
+    "borough": "manhattan"
   }
 }
