@@ -1173,5 +1173,20 @@
     "lat": 40.7321528,
     "lon": -74.0033037,
     "borough": "manhattan"
+  },
+  "276 Broome St, New York, NY": {
+    "lat": 40.7184628,
+    "lon": -73.9910711,
+    "borough": "manhattan"
+  },
+  "151 W 34th St (7th Floor), New York, NY": {
+    "lat": 40.7508895,
+    "lon": -73.9892551,
+    "borough": "manhattan"
+  },
+  "230 Vesey St, New York, NY": {
+    "lat": 40.7123174,
+    "lon": -74.0156188,
+    "borough": "manhattan"
   }
 }
