@@ -1188,5 +1188,10 @@
     "lat": 40.7123174,
     "lon": -74.0156188,
     "borough": "manhattan"
+  },
+  "620 6th Ave, New York, NY": {
+    "lat": 40.7401382,
+    "lon": -73.9946367,
+    "borough": "manhattan"
   }
 }
