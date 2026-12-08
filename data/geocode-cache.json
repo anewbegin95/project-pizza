@@ -1193,5 +1193,16 @@
     "lat": 40.7401382,
     "lon": -73.9946367,
     "borough": "manhattan"
+  },
+  "Times Square & Soho, New York, NY": null,
+  "51 W 34th St (suite 110), New York, NY": {
+    "lat": 40.7497436,
+    "lon": -73.9872192,
+    "borough": "manhattan"
+  },
+  "66 Delancey St, New York, NY": {
+    "lat": 40.7195035,
+    "lon": -73.9905455,
+    "borough": "manhattan"
   }
 }
