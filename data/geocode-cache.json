@@ -1204,5 +1204,20 @@
     "lat": 40.7195035,
     "lon": -73.9905455,
     "borough": "manhattan"
+  },
+  "W 40th St & 6th Ave, New York, NY": {
+    "lat": 40.7538874,
+    "lon": -73.9846655,
+    "borough": "manhattan"
+  },
+  "51 W 34th St, New York, NY": {
+    "lat": 40.7497436,
+    "lon": -73.9872192,
+    "borough": "manhattan"
+  },
+  "89 South St, New York, NY": {
+    "lat": 40.7051819,
+    "lon": -74.0024556,
+    "borough": "manhattan"
   }
 }
