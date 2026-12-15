@@ -1219,5 +1219,11 @@
     "lat": 40.7051819,
     "lon": -74.0024556,
     "borough": "manhattan"
+  },
+  "14th St & 9th Ave, New York, NY": null,
+  "500 6th Ave, New York, NY": {
+    "lat": 40.7363314,
+    "lon": -73.9971712,
+    "borough": "manhattan"
   }
 }
