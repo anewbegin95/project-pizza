@@ -12,8 +12,8 @@
     "lighthouse:ci": "lhci autorun --config=.lighthouserc.json"
   },
   "devDependencies": {
-    "@lhci/cli": "^0.17.0",
-    "@playwright/test": "^1.66.0",
+    "@lhci/cli": "^0.18.0",
+    "@playwright/test": "^1.66.1",
     "htmlhint": "^1.9.2",
     "http-server": "^14.1.1",
     "js-yaml": "^5.6.0",
